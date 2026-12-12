@@ -265,7 +265,7 @@ async def main():
     
     message += "━━━━━━━━━━━━━━━━━━━━━━━━━\n\n"
     message += f"🕐 {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} UTC\n\n"
-    message += "💰 Data from RecehDEX on Micin Chain"
+    message += "💰 Data from RecehDEX on MicinChain"
     
     # Tombol
     keyboard = [
