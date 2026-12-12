@@ -16,14 +16,14 @@ if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
 
 # ================= ADDRESS =================
 FACTORY_ADDRESS = "0xAeEdf8B9925c6316171f7c2815e387DE596Fa11B"
-USDT_ADDRESS = "0x77D3C50C355Adb3013E115AC4697613507796750"
-WRIC_ADDRESS = "0xEa126036c94Ab6A384A25A70e29E2fE2D4a91e68"
+USDT_ADDRESS = "0xDFc1274153A19889aaF8eF9C2434168D7cBAB3F6"
+WRIC_ADDRESS = "0x425a16c200c88a918f04e60486f4ec66ffc7799e"
 
-RPC_URL = "https://seed-richechain.com"
-DEX_URL = "https://dex.cryptoreceh.com/?chain=riche"
-PAIR_INFO_URL = "https://dex.cryptoreceh.com/?chain=riche&page=markets"
+RPC_URL = "https://rpc.micincoin.my.id"
+DEX_URL = "https://dex.cryptoreceh.com/?chain=micin"
+PAIR_INFO_URL = "https://dex.cryptoreceh.com/?chain=micin&page=markets"
 CREATE_TOKEN_URL = "https://app.cryptoreceh.com/"
-BANNER_URL = "https://raw.githubusercontent.com/recehdex/images/refs/heads/main/recehdex-banner.png"
+BANNER_URL = "https://cryptoreceh.com/blog/wp-content/uploads/Micin-Blockchain-Validator-4-Aktif-1024x576.webp"
 
 w3 = Web3(Web3.HTTPProvider(RPC_URL))
 
@@ -265,7 +265,7 @@ async def main():
     
     message += "━━━━━━━━━━━━━━━━━━━━━━━━━\n\n"
     message += f"🕐 {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} UTC\n\n"
-    message += "💰 Data from RecehDEX on Riche Chain"
+    message += "💰 Data from RecehDEX on Micin Chain"
     
     # Tombol
     keyboard = [
